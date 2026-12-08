@@ -118,7 +118,7 @@ day hold different clips with identical names. This has now caused **two**
 distinct silent-data-loss bugs, both found after the fact. Treat any change
 in this area as high risk.
 
-**Bug 1 — destination compared against itself (fixed in aad61f1).** The
+**Bug 1 — destination compared against itself (fixed in `aad61f1`, the same commit as the UTC fix).** The
 original skip check compared the destination against its own sidecar, which
 always matched, so the second card's clips were reported "Skipping
 (verified)" and never copied, with exit 0. The check must compare **source
